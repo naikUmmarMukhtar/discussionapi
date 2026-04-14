@@ -69,3 +69,4 @@ GET    /api/v1/health
 ## Migrating to SQL Server Later
 
 Same table names, same columns, same API contract. Just swap `better-sqlite3` → `mssql` in `db.js`.
+# discussionapi
